@@ -1,0 +1,223 @@
+/* GLOBAL RESET DAN FONT */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f4f8; 
+    color: #333;
+}
+
+/* --- HEADER DAN NAVIGASI --- */
+header {
+    background: #5C1E7B; /* UNGU TUA RUMPI */
+    color: #ffffff;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover, .login-btn:hover {
+    background-color: #794098; /* Ungu lebih terang saat hover */
+    border-radius: 4px;
+}
+
+.login-btn {
+    background-color: #f97316; /* Oranye untuk tombol Login */
+    border-radius: 4px;
+    margin-left: 10px;
+    padding: 10px 15px !important;
+}
+
+/* --- MAIN CONTENT LAYOUT --- */
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 40px;
+    margin-bottom: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: #5C1E7B; /* UNGU TUA RUMPI */
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.2em;
+    border-bottom: 3px solid #f97316; /* Garis bawah Oranye */
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    /* Gunakan background Ungu/Desain RUMPI */
+    background: #794098; 
+    color: #ffffff;
+    text-align: center;
+    padding: 120px 20px;
+    min-height: 450px;
+    position: relative;
+    z-index: 1;
+    border-radius: 0; /* Hilangkan radius di Hero */
+    box-shadow: none;
+}
+
+.hero h1 { font-size: 3.5em; margin-bottom: 15px; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); }
+.hero p { font-size: 1.3em; margin-bottom: 30px; }
+
+/* Tombol Utama */
+.btn, .btn-secondary {
+    background-color: #f97316; /* Oranye */
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1em;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover { background-color: #ea580c; }
+.btn-secondary { background-color: #555; margin-top: 20px; }
+.btn-secondary:hover { background-color: #333; }
+
+/* --- PROFIL SECTION --- */
+.content-row {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+.profile-text {
+    flex: 2; 
+}
+
+.profile-card {
+    flex: 1; 
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background: #fafafa;
+}
+.jargon-text {
+    font-style: italic;
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #f97316;
+}
+
+/* --- FRAKSI LAYOUT --- */
+#fraksi-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px;
+    padding: 20px;
+    background: none;
+    box-shadow: none;
+}
+
+.fraksi-card {
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 5px solid #5C1E7B; /* Garis Ungu */
+}
+
+.fraksi-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.fraksi-card h3 {
+    color: #f97316;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+    border-bottom: 1px dashed #eee;
+    padding-bottom: 10px;
+}
+
+.fraksi-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #5C1E7B;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Kahuripan Login */
+.special-kahuripan {
+    border: 3px solid #f97316; 
+    border-top: 5px solid #f97316;
+}
+
+.btn-login {
+    background-color: #5C1E7B;
+    color: white !important; 
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #794098;
+    text-decoration: none;
+}
+
+
+/* --- FOOTER --- */
+footer {
+    background: #333333;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    font-size: 0.9em;
+}
+
+/* --- Media Queries (Untuk HP/Layar Kecil) --- */
+@media (max-width: 768px) {
+    header { flex-direction: column; }
+    nav ul { flex-direction: column; align-items: center; padding-top: 10px; }
+    .content-row { flex-direction: column; }
+    .profile-card { margin-top: 20px; }
+    .hero h1 { font-size: 2.5em; }
+}
